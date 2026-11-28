@@ -56,11 +56,8 @@ The React app includes product management, a sale register, dashboard metrics, a
 
 The project does not create multiple user accounts by default, but the setup flow and scripts create an initial superuser which is treated as the store owner.
 
-- Owner / Superuser (created by `setup.bat` or `createsuperuser`):
-   - Username: `admin`
-   - Email: `admin@example.com`
-   - Password: `Admin123!`
-
+- Owner / Superuser (created by `setup.bat` or `createsuperuser`)
+  
 - Notes:
    - The first user you create (when no users exist) is considered the `owner` and will have full permissions.
    - Additional roles supported: `manager`, `cashier`, `staff`. Create these users from the `Users` page in the UI or via the API.
